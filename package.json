@@ -1,0 +1,1 @@
+{"description":"One exact Bitcoin price call for 00:00 UTC 8 December 2026 plus one sentence of concrete reasoning.","engines":{"node":">=22.18"},"license":"MIT","main":"main.ts","name":"call-the-bitcoin-number","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
